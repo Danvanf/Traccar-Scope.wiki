@@ -18,7 +18,7 @@ Project overview: (https://github.com/Danvanf/Traccar-React#readme)
 
 Settings and screenshots guide: (https://github.com/Danvanf/Traccar-React/blob/master/docs/SETTINGS_CONFIGURATION_GUIDE.md)
 
-Architecture and operations notes: (https://github.com/Danvanf/Traccar-React/blob/master/AI_OVERVIEW.md)(vscode-file://vscode-app/c:/Program%20Files/Microsoft%20VS%20Code/e4c7e7b1d6/resources/app/out/vs/code/electron-browser/workbench/workbench.html)
+Architecture and operations notes: (https://github.com/Danvanf/Traccar-React/blob/master/AI_OVERVIEW.md)
 
 
 
