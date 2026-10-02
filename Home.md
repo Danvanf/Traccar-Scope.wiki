@@ -14,11 +14,11 @@ Running Traccar in Docker with a Teltonika FMB003 removed monthly tracking costs
 Large Bouncie history imports are intentionally paced to avoid overloading provider systems. Importing a full year can take time, but it is designed to be safe and repeatable.
 [text](url)
 ## Start Here
-[Project overview:] (https://github.com/Danvanf/Traccar-React#readme) (vscode-file://vscode-app/c:/Program%20Files/Microsoft%20VS%20Code/e4c7e7b1d6/resources/app/out/vs/code/electron-browser/workbench/workbench.html)
+Project overview: (https://github.com/Danvanf/Traccar-React#readme) 
 
-Settings and screenshots guide: [https://github.com/Danvanf/Traccar-React/blob/master/docs/SETTINGS_CONFIGURATION_GUIDE.md](vscode-file://vscode-app/c:/Program%20Files/Microsoft%20VS%20Code/e4c7e7b1d6/resources/app/out/vs/code/electron-browser/workbench/workbench.html)
+Settings and screenshots guide: (https://github.com/Danvanf/Traccar-React/blob/master/docs/SETTINGS_CONFIGURATION_GUIDE.md)
 
-Architecture and operations notes: [https://github.com/Danvanf/Traccar-React/blob/master/AI_OVERVIEW.md](vscode-file://vscode-app/c:/Program%20Files/Microsoft%20VS%20Code/e4c7e7b1d6/resources/app/out/vs/code/electron-browser/workbench/workbench.html)
+Architecture and operations notes: (https://github.com/Danvanf/Traccar-React/blob/master/AI_OVERVIEW.md)(vscode-file://vscode-app/c:/Program%20Files/Microsoft%20VS%20Code/e4c7e7b1d6/resources/app/out/vs/code/electron-browser/workbench/workbench.html)
 
 
 
