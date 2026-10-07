@@ -20,7 +20,7 @@ Running Traccar in Docker with a Teltonika FMB003 removed monthly tracking costs
 
 ### Important expectation
 Large Bouncie history imports are intentionally paced to avoid overloading provider systems. Importing a full year can take time, but it is designed to be safe and repeatable.
-[text](url)
+
 ## Start Here
 Project overview: (https://github.com/Danvanf/Traccar-React#readme) 
 
