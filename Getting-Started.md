@@ -26,8 +26,12 @@ Screenshots focus on the controls; identifying information and map locations hav
 ## Where to go next
 
 - [Map and vehicle status](Map-and-Vehicle-Status)
+- [Inspect a route point](Map-Point-Telemetry)
 - [History, trips, tags, and notes](History-and-Trips)
 - [Telemetry graphs](Telemetry-Graphs)
 - [Reports](Reports)
 - [Settings and vehicle setup](Settings-and-Vehicle-Setup)
+- [Vehicle Catalog](Vehicle-Catalog)
+- [Named Places and track markers](Named-Places-and-Track-Markers)
+- [Trip Tags](Trip-Tags)
 - [Troubleshooting](Troubleshooting)

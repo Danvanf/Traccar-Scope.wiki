@@ -8,6 +8,8 @@ Choose the gear on the map to open **Settings**, then expand a section. Some con
 
 General contains **API Base URL**, **Vehicle API Base URL**, Traccar connection credentials, **Poll Interval (ms)**, **Realtime Hours**, **Movement Threshold (m)**, **Display Units**, **Theme**, and **Device Source**.
 
+![General settings with connection credentials permanently covered](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-React/images/16-general-redacted.png)
+
 The Traccar API and Vehicle API are separate services. Deployments using a reverse proxy commonly use `/api` and `/vehicle-api`; follow the values supplied for your installation. Vehicle App sign-in is separate from the Traccar connection credentials.
 
 Polling controls refresh frequency, realtime hours controls the lookback window, and movement threshold affects route-distance filtering and fallback trip detection. Display units selects Imperial or Metric; theme offers Auto, Light, and Dark.
@@ -24,13 +26,17 @@ The catalog vehicle and the Traccar tracker are separate records. **Current Devi
 
 The field **checkbox** controls visibility on the Vehicle Status card. The adjacent **switch** controls map point popups. Choose **Save Status Card Fields** to save those preferences.
 
+The illustrated [Vehicle Catalog guide](Vehicle-Catalog) covers the vehicle form, assignments, and both field controls.
+
 **Email sender for this vehicle** can override the default sender mailbox. A blank override uses the default configured under Email Alerts.
 
 ## Speed Bands, Named Places, and Trip Tags
 
 - **Speed Bands** configures per-vehicle speed ranges and colors. Save with **Save Speed Bands**.
-- **Named Places** defines reusable locations and their matching radius, with global or vehicle scope. These can provide trip start/end context.
+- **Named Places** defines reusable locations and their matching radius, with global or vehicle scope. This version enters radii in yards. It also supports start, finish, and split-point track roles; see [Named Places and track markers](Named-Places-and-Track-Markers).
 - **Trip Tags** defines reusable classification labels and colors. Apply labels from a selected trip's **Add Tag** control.
+
+See [Trip Tags](Trip-Tags) for creating labels and applying them to trips.
 
 ## Protocol profiles
 

@@ -5,15 +5,19 @@
 Start with [Getting started](Getting-Started), then use the illustrated walkthroughs:
 
 - [Map and vehicle status](Map-and-Vehicle-Status)
+- [Inspect a route point and vehicle status](Map-Point-Telemetry)
 - [History, trips, tags, and notes](History-and-Trips)
 - [Telemetry graphs](Telemetry-Graphs)
 - [Reports](Reports)
 - [Settings and vehicle setup](Settings-and-Vehicle-Setup)
+- [Vehicle Catalog and assignments](Vehicle-Catalog)
+- [Named Places and track markers](Named-Places-and-Track-Markers)
+- [Trip Tags](Trip-Tags)
 - [Device Protocol Profile Editor](Device-Protocol-Profile-Editor)
 - [Import and export](Import-and-Export)
 - [Troubleshooting](Troubleshooting)
 
-Use your own installation's application URL when following these instructions. Screenshots show the working application with identifying details and map locations cropped out.
+Use your own installation's application URL when following these instructions. Screenshots show the working application with sensitive values cropped out, covered, or blurred. The highway example omits private endpoints and covers numeric coordinates. Keys and credentials are covered permanently; VINs and stored tag names are blurred.
 
 If you used Automatic and moved to Bouncie, this project is built for that exact path.
 

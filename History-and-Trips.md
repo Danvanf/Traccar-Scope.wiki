@@ -25,6 +25,8 @@ The **Notifications** panel shows stored events for the current context. A selec
 
 Administrators can create reusable labels in **Settings → Trip Tags**, with an optional vehicle scope and a color. Consistent labels make trip classification and report filtering easier.
 
+See [Trip Tags](Trip-Tags) for the illustrated label-creation workflow.
+
 ## Add notes
 
 1. Select a trip.
