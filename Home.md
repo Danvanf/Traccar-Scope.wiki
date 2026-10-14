@@ -1,4 +1,20 @@
  # Welcome to the Traccar-React Wiki
+
+## Application help
+
+Start with [Getting started](Getting-Started), then use the illustrated walkthroughs:
+
+- [Map and vehicle status](Map-and-Vehicle-Status)
+- [History, trips, tags, and notes](History-and-Trips)
+- [Telemetry graphs](Telemetry-Graphs)
+- [Reports](Reports)
+- [Settings and vehicle setup](Settings-and-Vehicle-Setup)
+- [Device Protocol Profile Editor](Device-Protocol-Profile-Editor)
+- [Import and export](Import-and-Export)
+- [Troubleshooting](Troubleshooting)
+
+Use your own installation's application URL when following these instructions. Screenshots show the working application with identifying details and map locations cropped out.
+
 If you used Automatic and moved to Bouncie, this project is built for that exact path.
 
 I have tracked my vehicles since 2015. After Automatic shut down, Bouncie covered core tracking, but I still wanted features and historical control that were missing for my workflow.
@@ -27,6 +43,3 @@ Project overview: (https://github.com/Danvanf/Traccar-React#readme)
 Settings and screenshots guide: (https://github.com/Danvanf/Traccar-React/blob/master/docs/SETTINGS_CONFIGURATION_GUIDE.md)
 
 Architecture and operations notes: (https://github.com/Danvanf/Traccar-React/blob/master/AI_OVERVIEW.md)
-
-
-

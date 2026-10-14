@@ -1,0 +1,29 @@
+# Import and export
+
+Choose **Import/Export data** on the map toolbar to open **Import / Export Data**.
+
+![Raw-position export and CSV restore controls](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-React/images/08-import-export.jpg)
+
+## Export raw positions
+
+1. Choose the source **Device**.
+2. Choose **Attribute Headers**: human-readable labels with Teltonika IDs, or Teltonika attribute IDs.
+3. Choose a **Range Preset**, such as Today, This Week, This Month, This Year, All Time, or Custom.
+4. For a custom range, enter the dates requested by the dialog.
+5. Choose **Export All Data In Range (CSV)** and review the status message.
+
+This export is for raw Traccar positions and spreadsheet analysis. To export summarized trip results, use [Reports](Reports). Graphs also have their own **Export telemetry** control.
+
+## Restore a CSV
+
+Under **Restore CSV Data**, choose a Bouncie trip export or a Traccar React position export. The dialog states that format detection uses the headers. Traccar React position exports restore raw positions to the selected device and rebuild duplicate-safe trips; notes, tags, and events remain server-side.
+
+Select the intended device and verify the file before choosing it. Restoring data writes to the application; it is a separate operation from downloading an export.
+
+## Bouncie history
+
+Open **Settings → Bouncie REST Import** for the provider's connection and historical import controls. Use the client registration and redirect URL for your installation. Review the requested date window and import status before starting another import. Large imports are paced and can take time.
+
+## Operations reports
+
+The import/export dialog also offers **Daily Report**, **Growth Report**, **Maintenance Report**, and **Retention Preview** under Admin / Operations Reports, when available to your account.
