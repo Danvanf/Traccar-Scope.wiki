@@ -4,7 +4,7 @@
 
 Open **Devices** and check the selection. If the list is empty, have an administrator verify the Traccar connection under **Settings → General**, including API Base URL, credentials, and Device Source. Check the application's status message for connection errors.
 
-Vehicle App login and the Traccar connection are separate, so a successful sign-in does not prove the tracker service is reachable.
+Traccar React API login and the Traccar connection are separate, so a successful sign-in does not prove the tracker service is reachable.
 
 ## Older trips are missing from History
 

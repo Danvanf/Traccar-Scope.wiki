@@ -6,11 +6,11 @@ Choose the gear on the map to open **Settings**, then expand a section. Some con
 
 ## General
 
-General contains **API Base URL**, **Vehicle API Base URL**, Traccar connection credentials, **Poll Interval (ms)**, **Realtime Hours**, **Movement Threshold (m)**, **Display Units**, **Theme**, and **Device Source**.
+General contains **API Base URL**, **Traccar React API Base URL**, Traccar connection credentials, **Poll Interval (ms)**, **Realtime Hours**, **Movement Threshold (m)**, **Display Units**, **Theme**, and **Device Source**.
 
-![General settings with connection credentials permanently covered](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-React/images/16-general-redacted.png)
+![API connection fields; account details are outside the capture](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-React/images/16-general-redacted.jpg)
 
-The Traccar API and Vehicle API are separate services. Deployments using a reverse proxy commonly use `/api` and `/vehicle-api`; follow the values supplied for your installation. Vehicle App sign-in is separate from the Traccar connection credentials.
+The Traccar API and Traccar React API are separate services. Deployments using a reverse proxy commonly use `/api` and `/traccar-react-api`; follow the values supplied for your installation. Traccar React API sign-in is separate from the Traccar connection credentials.
 
 Polling controls refresh frequency, realtime hours controls the lookback window, and movement threshold affects route-distance filtering and fallback trip detection. Display units selects Imperial or Metric; theme offers Auto, Light, and Dark.
 

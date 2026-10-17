@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Getting started](Getting-Started)
+- [Traccar React API](Traccar-React-API)
 - [Map and vehicle status](Map-and-Vehicle-Status)
 - [Route point telemetry](Map-Point-Telemetry)
 - [History and trips](History-and-Trips)

@@ -4,6 +4,8 @@
 
 Start with [Getting started](Getting-Started), then use the illustrated walkthroughs:
 
+For application connection settings and deployment names, see [Traccar React API](Traccar-React-API).
+
 - [Map and vehicle status](Map-and-Vehicle-Status)
 - [Inspect a route point and vehicle status](Map-Point-Telemetry)
 - [History, trips, tags, and notes](History-and-Trips)

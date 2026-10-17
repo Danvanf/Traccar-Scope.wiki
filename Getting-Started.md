@@ -5,11 +5,11 @@ Traccar React brings vehicle locations, trip history, telemetry, and reports tog
 ## Sign in
 
 1. Open the application URL supplied by your administrator. Each installation has its own address.
-2. Enter your Vehicle App username and password, then choose **Sign in**.
+2. Enter your Traccar React username and password, then choose **Sign in**.
 3. Check the status message. **Traccar API: ok** indicates that the app can reach the tracking service.
 4. Open **Devices** and select the trackers you want to view.
 
-Your Vehicle App sign-in and the Traccar connection settings serve different purposes. Administrators manage application accounts under **Settings → Users and Groups**.
+Your application sign-in and the Traccar connection settings serve different purposes. Administrators manage application accounts under **Settings → Users and Groups**.
 
 ## Review your first trip
 

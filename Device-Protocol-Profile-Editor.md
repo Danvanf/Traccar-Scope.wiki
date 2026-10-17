@@ -48,6 +48,6 @@ An uncertain field can remain raw until its meaning is confirmed. The example pr
 
 Use **Save** to save while staying in the editor, **Save and Close** to save and exit, or **Back to Settings** to return. If prompted about unsaved changes, choose whether to save, discard, or keep editing.
 
-Check the synchronization status. The observed deployment reported **Device profiles synchronized with the Vehicle App database**. Changes to a shared profile affect every vehicle assigned to it, so review the conversion preview before saving.
+Check the synchronization status. The observed deployment reported **Device profiles synchronized with the Traccar React API database**. Changes to a shared profile affect every vehicle assigned to it, so review the conversion preview before saving.
 
 [Settings and vehicle setup](Settings-and-Vehicle-Setup) explains how to assign a profile to a vehicle.
