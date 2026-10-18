@@ -4,7 +4,7 @@
 
 Start with [Getting started](Getting-Started), then use the illustrated walkthroughs:
 
-For a clean single-host installation of Traccar and Traccar React together, see [Install Traccar and Traccar React together](Install-Traccar-and-Traccar-React).
+For a clean first-test installation of both applications with one script, see [Automated Traccar + Traccar React installation](Install-Traccar-and-Traccar-React).
 
 For application connection settings and deployment names, see [Traccar React API](Traccar-React-API).
 

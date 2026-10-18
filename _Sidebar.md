@@ -2,7 +2,7 @@
 
 - [Home](Home)
 - [Getting started](Getting-Started)
-- [Install Traccar and Traccar React together](Install-Traccar-and-Traccar-React)
+- [Automated Traccar + Traccar React installation](Install-Traccar-and-Traccar-React)
 - [Traccar React API](Traccar-React-API)
 - [Map and vehicle status](Map-and-Vehicle-Status)
 - [Route point telemetry](Map-Point-Telemetry)
