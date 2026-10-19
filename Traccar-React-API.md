@@ -21,7 +21,7 @@ Regular users sign in with their Traccar React application account. The administ
 | Configuration section | `TraccarReactApi` |
 | Browser API prefix | `/traccar-react-api` |
 
-The former backend name was VehicleApp. Existing saved application URLs are migrated when loaded. An existing PostgreSQL database must be renamed separately during an upgrade; changing a container name does not rename its database. Administrators should follow the API naming migration and Docker deployment documents supplied with their checkout of the [application repository](https://github.com/Danvanf/Traccar-React).
+The former backend name was VehicleApp. Existing saved application URLs are migrated when loaded. An existing PostgreSQL database must be renamed separately during an upgrade; changing a container name does not rename its database. For upgrade steps, follow the [API naming migration](https://github.com/Danvanf/Traccar-React/blob/master/docs/API_NAMING_MIGRATION.md). For a manual deployment alongside an existing Traccar server, see [Install Traccar React Manual Deployment](https://github.com/Danvanf/Traccar-React/blob/master/docs/INSTALL_TRACCAR_REACT_MANUAL_DEPLOYMENT.md). The [application repository](https://github.com/Danvanf/Traccar-React) also includes an [automated full-stack install guide](https://github.com/Danvanf/Traccar-React/blob/master/docs/INSTALL_FULL_STACK.md); the step-by-step [Wiki installation page](https://github.com/Danvanf/Traccar-React/wiki/Install-Traccar-and-Traccar-React) remains the user-facing walkthrough.
 
 Fresh combined deployments initialize the application database and required core tables automatically before starting the API. Existing database volumes retain their data and do not rerun PostgreSQL's first-install scripts.
 
