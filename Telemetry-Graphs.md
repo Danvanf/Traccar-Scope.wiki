@@ -9,7 +9,7 @@ Use telemetry graphs to compare recorded values over a trip or selected days.
 3. Under **Data elements**, check one or more numeric fields.
 4. Use the color control beside a field to distinguish its line.
 
-![Trip graph and numeric field selection](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-React/images/04-telemetry.jpg)
+![Trip graph and numeric field selection](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/04-telemetry.jpg)
 
 The available fields come from the recorded positions and their protocol mappings. An **Unmapped** label means the field does not have a recognized translation in the current context. Fields listed as **Ignored for now** are excluded from the graph.
 

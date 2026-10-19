@@ -2,15 +2,15 @@
 
 Choose the gear on the map to open **Settings**, then expand a section. Some controls require administrator access.
 
-![Settings sections](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-React/images/05-settings.jpg)
+![Settings sections](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/05-settings.jpg)
 
 ## General
 
-General contains **API Base URL**, **Traccar React API Base URL**, Traccar connection credentials, **Poll Interval (ms)**, **Realtime Hours**, **Movement Threshold (m)**, **Display Units**, **Theme**, and **Device Source**.
+General contains **API Base URL**, **Traccar Scope API Base URL**, Traccar connection credentials, **Poll Interval (ms)**, **Realtime Hours**, **Movement Threshold (m)**, **Display Units**, **Theme**, and **Device Source**.
 
-![API connection fields; account details are outside the capture](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-React/images/16-general-redacted.jpg)
+![API connection fields; account details are outside the capture](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/16-general-redacted.jpg)
 
-The Traccar API and Traccar React API are separate services. Deployments using a reverse proxy commonly use `/api` and `/traccar-react-api`; follow the values supplied for your installation. Traccar React API sign-in is separate from the Traccar connection credentials.
+The Traccar API and Traccar Scope API are separate services. Deployments using a reverse proxy commonly use `/api` and `/traccar-scope-api`; follow the values supplied for your installation. Traccar Scope API sign-in is separate from the Traccar connection credentials.
 
 Polling controls refresh frequency, realtime hours controls the lookback window, and movement threshold affects route-distance filtering and fallback trip detection. Display units selects Imperial or Metric; theme offers Auto, Light, and Dark.
 

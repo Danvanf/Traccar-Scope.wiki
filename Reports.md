@@ -10,7 +10,7 @@ Choose **Stats** on the map to open **Reports**. Reports summarize the vehicles 
 4. Choose **Group by**, **Units**, and **Tag** when those filters are available.
 5. Choose **Run report** and wait for the result.
 
-![Report selection and filters](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-React/images/09-report-filters.jpg)
+![Report selection and filters](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/09-report-filters.jpg)
 
 **Usage Summary** shows totals such as trip count, distance, duration, average trip distance, average duration, events, and maximum speed. The table groups results according to the selected grouping.
 

@@ -14,7 +14,7 @@ Use **+** and **−** to zoom. The toolbar below them contains these controls, f
 | Import/export arrow | Open data export and CSV restore tools. |
 | Reset windows arrow | Return floating panels to their original positions. |
 
-![Map toolbar, cropped to the controls](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-React/images/01-map-controls.jpg)
+![Map toolbar, cropped to the controls](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/01-map-controls.jpg)
 
 The **Speed bands** legend explains the colors used for speed ranges. Double-click the legend to reach its editor. **Track locations** identifies the start and finish colors.
 

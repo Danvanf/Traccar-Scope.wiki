@@ -10,7 +10,7 @@ Select a recorded route point to see what the tracker reported at that moment. T
 4. Check the Vehicle Status card. It updates to the selected point's timestamp and values.
 5. Click another dot to compare a different moment. Use **×** to close the popup.
 
-![Highway route point with numeric coordinates redacted](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-React/images/11-highway-point-redacted.png)
+![Highway route point with numeric coordinates redacted](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/11-highway-point-redacted.png)
 
 This highway example shows both the point's **Speed** and its **OBD Vehicle Speed**, plus fuel level, RPM, ignition, motion, satellite count, and tracker signal. The two speed fields are separate measurements and need not be identical. Read each field's label and unit rather than treating them as the same source.
 
@@ -18,7 +18,7 @@ Route colors follow the selected vehicle's **Speed Bands**. A dense trail repres
 
 ## Read the Vehicle Status card
 
-![Expanded status card with the vehicle name redacted](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-React/images/10-vehicle-status.png)
+![Expanded status card with the vehicle name redacted](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/10-vehicle-status.png)
 
 Start with the **Point** timestamp and age at the bottom. A historical point may be many minutes old while still being the correct point for the selected trip. It is not a live reading simply because the card shows an engine state.
 
@@ -41,7 +41,7 @@ Available fields depend on what the tracker recorded and which profile and displ
 4. Use the adjacent **switch** to include it in map point popups.
 5. Choose **Save Status Card Fields** when ready to apply your preferences.
 
-![Independent status-card checkboxes and popup switches](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-React/images/13-status-popup-fields.png)
+![Independent status-card checkboxes and popup switches](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/13-status-popup-fields.png)
 
 The example has Fuel Level enabled for popups while its status-card checkbox is clear. This explains why a field can appear in the popup and be absent from the card.
 

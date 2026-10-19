@@ -1,9 +1,9 @@
-**Traccar React Help**
+**Traccar Scope Help**
 
 - [Home](Home)
 - [Getting started](Getting-Started)
-- [Automated Traccar + Traccar React installation](Install-Traccar-and-Traccar-React)
-- [Traccar React API](Traccar-React-API)
+- [Automated Traccar + Traccar Scope installation](Install-Traccar-and-Traccar-Scope)
+- [Traccar Scope API](Traccar-Scope-API)
 - [Map and vehicle status](Map-and-Vehicle-Status)
 - [Route point telemetry](Map-Point-Telemetry)
 - [History and trips](History-and-Trips)

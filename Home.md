@@ -1,12 +1,12 @@
- # Welcome to the Traccar-React Wiki
+# Welcome to the Traccar Scope Wiki
 
 ## Application help
 
 Start with [Getting started](Getting-Started), then use the illustrated walkthroughs:
 
-For a clean first-test installation of both applications with one script, see [Automated Traccar + Traccar React installation](Install-Traccar-and-Traccar-React).
+For a clean first-test installation of both applications with one script, see [Automated Traccar + Traccar Scope installation](Install-Traccar-and-Traccar-Scope).
 
-For application connection settings and deployment names, see [Traccar React API](Traccar-React-API).
+For application connection settings and deployment names, see [Traccar Scope API](Traccar-Scope-API).
 
 - [Map and vehicle status](Map-and-Vehicle-Status)
 - [Inspect a route point and vehicle status](Map-Point-Telemetry)
@@ -27,7 +27,7 @@ If you used Automatic and moved to Bouncie, this project is built for that exact
 
 I have tracked my vehicles since 2015. After Automatic shut down, Bouncie covered core tracking, but I still wanted features and historical control that were missing for my workflow.
 
-Running Traccar in Docker with a Teltonika FMB003 removed monthly tracking costs and gave me full telemetry ownership. Traccar-React grew from that setup into a practical, self-hosted system for trip history, analysis, and diagnostics.
+Running Traccar in Docker with a Teltonika FMB003 removed monthly tracking costs and gave me full telemetry ownership. Traccar Scope grew from that setup into a practical, self-hosted system for trip history, analysis, and diagnostics.
 
 ### What this project does
 * Imports Bouncie trip and point history into its own database for long-term use.
@@ -46,8 +46,8 @@ Running Traccar in Docker with a Teltonika FMB003 removed monthly tracking costs
 Large Bouncie history imports are intentionally paced to avoid overloading provider systems. Importing a full year can take time, but it is designed to be safe and repeatable.
 
 ## Start Here
-Project overview: (https://github.com/Danvanf/Traccar-React#readme) 
+Project overview: (https://github.com/Danvanf/Traccar-Scope#readme)
 
-Settings and screenshots guide: (https://github.com/Danvanf/Traccar-React/blob/master/docs/SETTINGS_CONFIGURATION_GUIDE.md)
+Settings and screenshots guide: (https://github.com/Danvanf/Traccar-Scope/blob/master/docs/SETTINGS_CONFIGURATION_GUIDE.md)
 
-Architecture and operations notes: (https://github.com/Danvanf/Traccar-React/blob/master/AI_OVERVIEW.md)
+Architecture and operations notes: (https://github.com/Danvanf/Traccar-Scope/blob/master/AI_OVERVIEW.md)

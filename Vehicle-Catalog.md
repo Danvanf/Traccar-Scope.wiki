@@ -11,7 +11,7 @@ Vehicle Catalog describes the app-owned vehicle. A Traccar device describes its 
 5. Choose its **Traccar Device** and review **Effective From**.
 6. Choose **Save Vehicle**.
 
-![Vehicle configuration with identity values covered and VIN blurred](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-React/images/12-vehicle-catalog-redacted.png)
+![Vehicle configuration with identity values covered and VIN blurred](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/12-vehicle-catalog-redacted.png)
 
 **Effective From** is part of the assignment's history. When moving hardware between vehicles, use the actual changeover time and review existing assignments. Overlapping assignments can conflict with historical trip ownership.
 
@@ -28,7 +28,7 @@ The field grid has two controls for each measurement:
 - **Checkbox:** show the measurement in the Vehicle Status card.
 - **Switch:** show the measurement in map point popups.
 
-![Field selection controls](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-React/images/13-status-popup-fields.png)
+![Field selection controls](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/13-status-popup-fields.png)
 
 Choose **Save Status Card Fields** after changing the selection. A selected field still needs corresponding recorded data and a suitable mapping before it can display a value.
 

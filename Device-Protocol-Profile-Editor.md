@@ -10,7 +10,7 @@ Trackers often report compact keys such as `io32` or `axisX`. A Device Protocol 
 4. Choose an automotive system or search for a field by label, Traccar key, AVL ID, or unit.
 5. Select a field card to open its details.
 
-![Field search, system navigation, and mapping cards](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-React/images/06-profile-fields.jpg)
+![Field search, system navigation, and mapping cards](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/06-profile-fields.jpg)
 
 Use **Show** to filter all fields, unlabeled fields, fields with conversions, or status card fields. **Advanced / JSON** opens the underlying mapping representation.
 
@@ -40,7 +40,7 @@ The app can then convert the canonical value to Imperial or Metric display units
 
 Enter a value under **Raw sample**. The preview shows the raw, canonical, Imperial, and Metric results. For the coolant mapping shown here, a sample of **90 °C** displays as **194 °F** in Imperial units and **90 °C** in Metric units.
 
-![Field details and conversion preview](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-React/images/07-conversion-preview.jpg)
+![Field details and conversion preview](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/07-conversion-preview.jpg)
 
 An uncertain field can remain raw until its meaning is confirmed. The example profile leaves AVL 12/13 as device-configured values rather than inventing units.
 
@@ -48,6 +48,6 @@ An uncertain field can remain raw until its meaning is confirmed. The example pr
 
 Use **Save** to save while staying in the editor, **Save and Close** to save and exit, or **Back to Settings** to return. If prompted about unsaved changes, choose whether to save, discard, or keep editing.
 
-Check the synchronization status. The observed deployment reported **Device profiles synchronized with the Traccar React API database**. Changes to a shared profile affect every vehicle assigned to it, so review the conversion preview before saving.
+Check the synchronization status. The observed deployment reported **Device profiles synchronized with the Traccar Scope API database**. Changes to a shared profile affect every vehicle assigned to it, so review the conversion preview before saving.
 
 [Settings and vehicle setup](Settings-and-Vehicle-Setup) explains how to assign a profile to a vehicle.

@@ -13,7 +13,7 @@ Named Places associates a readable name with a map location and a matching radiu
 7. Optionally enter a **Track or course name** and **Notes**.
 8. Choose **Save Named Place**, then review the saved entry.
 
-![Named-place form without saved private locations](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-React/images/15-named-places.png)
+![Named-place form without saved private locations](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/15-named-places.png)
 
 The observed version enters radii in **yards** and converts them to meters for map use. Follow the unit shown next to the field in your installation. A wider radius accepts points farther from the center and can overlap nearby locations; choose a radius appropriate to the place.
 

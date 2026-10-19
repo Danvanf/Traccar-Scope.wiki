@@ -7,7 +7,7 @@
 3. Review the **Trips** panel that opens for that day.
 4. Select a trip to display its route and trip metadata.
 
-![History with a selected day](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-React/images/02-history.jpg)
+![History with a selected day](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/02-history.jpg)
 
 Use the refresh button beside **History** to refresh the list. **Select days** enables selecting multiple days for **Graph selected days**.
 
@@ -33,7 +33,7 @@ See [Trip Tags](Trip-Tags) for the illustrated label-creation workflow.
 2. Enter context in **Trip Notes**.
 3. Choose **Save Notes**.
 
-![Trip tag and notes controls](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-React/images/03-trip-notes.jpg)
+![Trip tag and notes controls](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/03-trip-notes.jpg)
 
 Choose **Save Notes** before closing the panel to keep your changes.
 

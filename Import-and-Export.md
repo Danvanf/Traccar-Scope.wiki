@@ -2,7 +2,7 @@
 
 Choose **Import/Export data** on the map toolbar to open **Import / Export Data**.
 
-![Raw-position export and CSV restore controls](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-React/images/08-import-export.jpg)
+![Raw-position export and CSV restore controls](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/08-import-export.jpg)
 
 ## Export raw positions
 
@@ -16,7 +16,7 @@ This export is for raw Traccar positions and spreadsheet analysis. To export sum
 
 ## Restore a CSV
 
-Under **Restore CSV Data**, choose a Bouncie trip export or a Traccar React position export. The dialog states that format detection uses the headers. Traccar React position exports restore raw positions to the selected device and rebuild duplicate-safe trips; notes, tags, and events remain server-side.
+Under **Restore CSV Data**, choose a Bouncie trip export or a Traccar Scope position export. The dialog states that format detection uses the headers. Traccar Scope position exports restore raw positions to the selected device and rebuild duplicate-safe trips; notes, tags, and events remain server-side.
 
 Select the intended device and verify the file before choosing it. Restoring data writes to the application; it is a separate operation from downloading an export.
 
