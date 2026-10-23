@@ -6,19 +6,21 @@ Open **Devices** and check the selection. If the list is empty, have an administ
 
 Traccar Scope API login and the Traccar connection are separate, so a successful sign-in does not prove the tracker service is reachable.
 
-## Older trips are missing from History
+## Older trips are missing from Trips
 
-Expand the appropriate year and month. Use the History refresh button. Confirm that the intended devices are selected and that your account can access the corresponding vehicles. If history is still absent, have an administrator check stored data and device assignments.
+Expand the appropriate year and month in **Trips**, then expand a day to see its trips. Use the refresh icon beside Trips. A month with a load error has a Retry action. Confirm that the intended devices are selected and that your account can access the corresponding vehicles. If history is still absent, have an administrator check stored data and device assignments.
 
 ## A panel is misplaced
 
-Choose **Reset windows to original positions** from the map toolbar. Panels can be dragged by their headings, and some have a separate height resize handle.
+On a wide screen, choose **Reset windows to original positions** from the map toolbar. This restores the default positions and hidden map keys. Panels can be dragged by their headings; Trips and Notifications have lower height-resize handles.
+
+On a phone, use the bottom **Map** button to leave an expanded sheet, or the active task's **Close** button to return to navigation. Desktop floating positions do not control the compact sheet.
 
 ## A graph is empty
 
 Check a numeric **Data element**. The initial graph may be empty until a field is selected. Confirm that the selected trip or days contain that field. Fields listed as ignored are not drawn.
 
-If closing and reopening the same trip graph appears to do nothing, try another trip's graph, then return to the original trip. This behavior was observed during the documentation walkthrough and needs further application testing.
+If a graph does not open, check whether its day/trip graph button is available and whether the data is still loading. Close the active task before returning to Trips. Retain any error message when reporting a problem.
 
 ## A telemetry value looks wrong
 
@@ -38,4 +40,6 @@ Review **Current Device Assignments** inside Vehicle Catalog and their effective
 
 ## Settings differ from a screenshot
 
-Your account permissions, deployed version, tracker protocol, and installation settings can change the available controls. The screenshots were captured from the working app on October 13, 2026; they intentionally omit identifying details and map locations.
+Your account permissions, screen width, deployed version, tracker protocol, and installation settings affect the available controls. Regular-user Settings focus on personal preferences and alerts; shared setup requires an administrator and several configuration sections need a wider screen. The compact report/transfer menu opens Import/Export Data; the full report catalog uses Stats in the wide workspace.
+
+The core Trips, mobile, map-control, Settings overview, report, graph, and field-selection captures were refreshed on October 22, 2026. Unchanged specialist configuration examples retain their earlier captures. Screenshots omit or cover identifying details and private locations.

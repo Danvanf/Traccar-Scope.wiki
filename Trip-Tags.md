@@ -16,12 +16,12 @@ The blur hides the names of the installation's existing tags. The field labels, 
 
 ## Apply a tag to a trip
 
-1. Select a day in **History** and select a trip in **Trips**.
+1. In **Trips**, expand a month and day, then select a trip. Scroll below that day's trip rows to reach its tag controls.
 2. Wait for its saved metadata to load.
 3. Choose the label in **Add Tag**.
 4. Choose **Add**.
 
-![Trip tag selector and notes controls](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/03-trip-notes.jpg)
+![Trip tag selector and notes controls](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/03-trip-notes.png)
 
 Use a small, consistent set of labels so equivalent trips can be compared. **Trip Notes** is the separate place for free-form context; choose **Save Notes** after editing it.
 

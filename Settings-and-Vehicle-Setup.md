@@ -1,14 +1,16 @@
 # Settings and vehicle setup
 
-Choose the gear on the map to open **Settings**, then expand a section. Some controls require administrator access.
+On a wide screen, choose the map's gear to open **Settings**. On a phone, choose **More → Settings and Named Places**. Expand the section you need. Settings opens above the workspace panels.
 
-![Settings sections](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/05-settings.jpg)
+Regular users see personal display units, theme, Email Alerts, and SMS Alerts. Shared connections, vehicle/profile configuration, places, tags, provider imports, and account administration require administrator access. Shared configuration sections such as Vehicle Catalog use a screen at least 1024 CSS pixels wide; follow the width notice on narrower screens. A tablet may need landscape orientation.
+
+![Settings sections](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/05-settings.png)
 
 ## General
 
-General contains **API Base URL**, **Traccar Scope API Base URL**, Traccar connection credentials, **Poll Interval (ms)**, **Realtime Hours**, **Movement Threshold (m)**, **Display Units**, **Theme**, and **Device Source**.
+For regular users, **General** provides display units and theme. For administrators, it also contains **API Base URL**, **Traccar Scope API Base URL**, Traccar connection credentials, **Poll Interval (ms)**, **Realtime Hours**, **Movement Threshold (m)**, **Display Units**, **Theme**, and **Device Source**.
 
-![API connection fields; account details are outside the capture](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/16-general-redacted.jpg)
+![API connection fields; account details are outside the capture](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/16-general-redacted.png)
 
 The Traccar API and Traccar Scope API are separate services. Deployments using a reverse proxy commonly use `/api` and `/traccar-scope-api`; follow the values supplied for your installation. Traccar Scope API sign-in is separate from the Traccar connection credentials.
 
@@ -20,9 +22,11 @@ Polling controls refresh frequency, realtime hours controls the lookback window,
 2. Choose an existing vehicle under **Edit vehicle**, or select **New vehicle**.
 3. Enter its name, VIN, year, make, model, and notes as appropriate.
 4. Choose its **Device Protocol Profile** and **Traccar Device**.
-5. Check **Effective From**, then choose **Save Vehicle** when ready.
+5. Review **Profile effective from** and **Device binding effective from**, then choose **Save Vehicle** when ready.
 
 The catalog vehicle and the Traccar tracker are separate records. **Current Device Assignments**, inside Vehicle Catalog, shows their current mapping. Choose **Refresh Assignments** to refresh it. Assignment dates affect which vehicle owns historical trips; review them carefully when hardware changes vehicles.
+
+The available field list combines the selected profile with fields found in the vehicle's history. Light-green labels mark received fields. **Show only received fields** narrows the list after the history scan completes; switch it off to return to all known choices. The text filter works alongside that switch. Filtering changes the displayed choices, not the saved selection.
 
 The field **checkbox** controls visibility on the Vehicle Status card. The adjacent **switch** controls map point popups. Choose **Save Status Card Fields** to save those preferences.
 

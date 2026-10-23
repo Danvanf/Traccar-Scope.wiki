@@ -8,9 +8,10 @@ For a clean first-test installation of both applications with one script, see [A
 
 For application connection settings and deployment names, see [Traccar Scope API](Traccar-Scope-API).
 
+- [Mobile guide: Map, Devices, Trips, and More](Mobile-Guide)
 - [Map and vehicle status](Map-and-Vehicle-Status)
 - [Inspect a route point and vehicle status](Map-Point-Telemetry)
-- [History, trips, tags, and notes](History-and-Trips)
+- [Trips, days, tags, and notes](History-and-Trips)
 - [Telemetry graphs](Telemetry-Graphs)
 - [Reports](Reports)
 - [Settings and vehicle setup](Settings-and-Vehicle-Setup)
@@ -20,6 +21,8 @@ For application connection settings and deployment names, see [Traccar Scope API
 - [Device Protocol Profile Editor](Device-Protocol-Profile-Editor)
 - [Import and export](Import-and-Export)
 - [Troubleshooting](Troubleshooting)
+
+The current interface combines History and trip content into one **Trips** panel, with months containing days and each day containing its trips. **Select** combines whole days and individual trips for graphing. On phones, **Map**, **Devices**, **Trips**, and **More** replace the floating-window workflow.
 
 Use your own installation's application URL when following these instructions. Screenshots show the working application with sensitive values cropped out, covered, or blurred. The highway example omits private endpoints and covers numeric coordinates. Keys and credentials are covered permanently; VINs and stored tag names are blurred.
 

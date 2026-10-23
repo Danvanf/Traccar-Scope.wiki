@@ -1,8 +1,8 @@
 # Import and export
 
-Choose **Import/Export data** on the map toolbar to open **Import / Export Data**.
+On a wide screen, choose **Import/Export data** on the map toolbar. On a phone, choose **More → Reports and data transfer**. Both open **Import / Export Data** in a task window with **Close**.
 
-![Raw-position export and CSV restore controls](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/08-import-export.jpg)
+![Raw-position export and CSV restore controls](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/08-import-export.png)
 
 ## Export raw positions
 
@@ -26,4 +26,4 @@ Open **Settings → Bouncie REST Import** for the provider's connection and hist
 
 ## Operations reports
 
-The import/export dialog also offers **Daily Report**, **Growth Report**, **Maintenance Report**, and **Retention Preview** under Admin / Operations Reports, when available to your account.
+The import/export dialog also offers **Daily Report**, **Growth Report**, **Maintenance Report**, and **Retention Preview** under **Admin / Operations Reports** for administrators. Regular users retain raw-position export and CSV restore without those operations buttons. These tools are separate from the full vehicle report catalog opened by **Stats** in the wide workspace.

@@ -4,12 +4,14 @@ Use telemetry graphs to compare recorded values over a trip or selected days.
 
 ## Open and populate a graph
 
-1. Choose a day in **History**.
-2. Choose the graph icon beside a trip, or use **Select days** followed by **Graph selected days**.
+1. Open **Trips**, expand a month, and open a day.
+2. Choose the graph icon beside a day or trip. For a combination, choose **Select**, check whole days and/or individual trips, then choose **Graph selected**.
 3. Under **Data elements**, check one or more numeric fields.
 4. Use the color control beside a field to distinguish its line.
 
-![Trip graph and numeric field selection](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/04-telemetry.jpg)
+![Trip graph and numeric field selection](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/04-telemetry.png)
+
+On a phone, the graph opens in a scrollable task. Scroll down to **Data elements**; **Close** returns to the trip workspace. When editing a field, use **Return to graph** to go back to the plot. Unsaved field edits offer Keep editing or Discard.
 
 The available fields come from the recorded positions and their protocol mappings. An **Unmapped** label means the field does not have a recognized translation in the current context. Fields listed as **Ignored for now** are excluded from the graph.
 

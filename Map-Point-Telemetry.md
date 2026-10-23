@@ -4,7 +4,7 @@ Select a recorded route point to see what the tracker reported at that moment. T
 
 ## Open a point popup
 
-1. Choose a day in **History** and select a trip from **Trips**.
+1. In **Trips**, expand a month and day, then select one of that day's trips.
 2. Zoom into part of its route until the individual dots are easy to select.
 3. Click a route dot. The popup shows its timestamp, location, speed, and enabled telemetry fields.
 4. Check the Vehicle Status card. It updates to the selected point's timestamp and values.
@@ -18,7 +18,7 @@ Route colors follow the selected vehicle's **Speed Bands**. A dense trail repres
 
 ## Read the Vehicle Status card
 
-![Expanded status card with the vehicle name redacted](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/10-vehicle-status.png)
+![Expanded status card for the selected historical point](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/10-vehicle-status.png)
 
 Start with the **Point** timestamp and age at the bottom. A historical point may be many minutes old while still being the correct point for the selected trip. It is not a live reading simply because the card shows an engine state.
 
@@ -43,7 +43,7 @@ Available fields depend on what the tracker recorded and which profile and displ
 
 ![Independent status-card checkboxes and popup switches](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/13-status-popup-fields.png)
 
-The example has Fuel Level enabled for popups while its status-card checkbox is clear. This explains why a field can appear in the popup and be absent from the card.
+The example combines received fields (green labels) with other known profile fields. Card checkboxes and popup switches are independent, so a field can appear in either display. **Show only received fields** narrows the choices to measurements found in the vehicle's history.
 
 ## Other fields, copying, and layout
 

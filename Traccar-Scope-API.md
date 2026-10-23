@@ -8,7 +8,7 @@ Administrators manage the application connection under **Settings → General**.
 
 Users sign in with their Traccar Scope account. Traccar connection credentials are configured separately in General settings.
 
-![API connection fields without account details](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/16-general-redacted.jpg)
+![API connection fields without account details](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/16-general-redacted.png)
 
 ## Names used in installations
 

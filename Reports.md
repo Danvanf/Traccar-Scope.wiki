@@ -1,6 +1,10 @@
 # Reports
 
-Choose **Stats** on the map to open **Reports**. Reports summarize the vehicles and trips your account is authorized to access.
+Choose **Stats** in the wide map workspace to open **Reports**. Reports summarize the vehicles and trips your account is authorized to access.
+
+All twelve report types below remain available to regular users for their authorized vehicles. **Admin / Operations Reports** are separate administrator tools in Import/Export Data.
+
+On a phone, **More → Reports and data transfer** currently opens **Import / Export Data**. Use the wide workspace's **Stats** button for the full vehicle report catalog.
 
 ## Run a report
 
@@ -10,7 +14,7 @@ Choose **Stats** on the map to open **Reports**. Reports summarize the vehicles 
 4. Choose **Group by**, **Units**, and **Tag** when those filters are available.
 5. Choose **Run report** and wait for the result.
 
-![Report selection and filters](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/09-report-filters.jpg)
+![Report selection and filters](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/09-report-filters.png)
 
 **Usage Summary** shows totals such as trip count, distance, duration, average trip distance, average duration, events, and maximum speed. The table groups results according to the selected grouping.
 

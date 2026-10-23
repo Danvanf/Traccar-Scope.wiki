@@ -1,40 +1,48 @@
-# History and trips
+# Trips: days, routes, tags, and notes
 
-## Find a day
+**Trips** combines the former History navigator and separate trip window. The hierarchy is **year → month → day → trips**; opening a day reveals its trips in place.
 
-1. Expand a year and month in **History**.
-2. Choose a day. Its summary shows trip count, distance, duration, maximum speed, and event count.
-3. Review the **Trips** panel that opens for that day.
-4. Select a trip to display its route and trip metadata.
+## Find and open a trip
 
-![History with a selected day](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/02-history.jpg)
+1. On a wide screen, use the floating **Trips** panel. On a phone, choose **Trips** in the bottom navigation.
+2. Expand the year and month you need. Older months load when opened; a failed month offers **Retry**.
+3. Choose a day to expand or collapse its trips. The day summary shows trip count, distance, duration, maximum speed, and event count.
+4. Choose a trip row to display its route and load its metadata. Its highlight distinguishes it from the other trips.
+5. Scroll below the day's trip rows for the selected trip's tags, notes, and any detected events.
 
-Use the refresh button beside **History** to refresh the list. **Select days** enables selecting multiple days for **Graph selected days**.
+![One Trips panel containing months, days, and nested trips](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/02-history.png)
 
-## Understand a trip
+Use the refresh icon beside **Trips** to reload history. On a phone, use **Expand** for the full list and **Map** to return to the route; **Reduce** restores the shared view. On a wide screen, drag the heading to move Trips or its lower resize handle to change its height.
 
-A trip row shows its vehicle, start and end times, duration, distance, maximum speed, and event count. The graph button beside the row opens telemetry for that trip.
+## Graph a day, a trip, or a selection
 
-The **Notifications** panel shows stored events for the current context. A selected trip can also show detected events, including maximum speed. Event source labels such as **traccar** and **calculated** distinguish where an event came from.
+Each day has its own graph icon beside its summary. Each trip also has a graph icon. These open telemetry for that specific day or trip.
 
-## Add a tag
+To combine days and individual trips:
 
-1. Select the trip and wait for its metadata to load.
-2. Choose a tag in **Add Tag**.
-3. Choose **Add**.
+1. Choose **Select** to reveal day and trip checkboxes.
+2. Check a day to include all its trips, or expand a day and check individual trips. You can combine choices across days.
+3. A partially checked day indicates that only some of its trips are included. Adjust its trip checkboxes as needed.
+4. Choose **Graph selected** to open the combined selection.
+5. Choose **Done** to leave selection mode.
 
-Administrators can create reusable labels in **Settings → Trip Tags**, with an optional vehicle scope and a color. Consistent labels make trip classification and report filtering easier.
+![Day and trip checkboxes with a partial day selection](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/27-trips-selection.png)
 
-See [Trip Tags](Trip-Tags) for the illustrated label-creation workflow.
+See [Telemetry graphs](Telemetry-Graphs) for fields, zoom, export, and sharing.
 
-## Add notes
+## Understand trip details and notifications
 
-1. Select a trip.
-2. Enter context in **Trip Notes**.
-3. Choose **Save Notes**.
+A trip row identifies its vehicle, start and end times, duration, distance, maximum speed, and event count. Selecting the row also selects its route on the map.
 
-![Trip tag and notes controls](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/03-trip-notes.jpg)
+**Notifications** shows stored events for the current range or day. Selected-trip details can also show detected events. Labels such as **traccar** and **calculated** distinguish their sources. On a phone, reach Notifications through **More → Notifications**.
 
-Choose **Save Notes** before closing the panel to keep your changes.
+## Add tags and notes
 
-See [Telemetry graphs](Telemetry-Graphs) to explore recorded fields and [Reports](Reports) to summarize saved trips.
+1. Select a trip and wait for its metadata to load.
+2. Scroll beneath that day's trip list.
+3. To attach an existing label, choose it under **Add Tag**, then choose **Add**.
+4. Enter context in **Trip Notes**, then choose **Save Notes**.
+
+![Selected-trip tags and notes within the unified Trips panel](https://raw.githubusercontent.com/wiki/Danvanf/Traccar-Scope/images/03-trip-notes.png)
+
+Choose **Save Notes** before leaving an edited note. Administrators create reusable labels in **Settings → Trip Tags**, with an optional vehicle scope and color. See [Trip Tags](Trip-Tags) for that workflow.

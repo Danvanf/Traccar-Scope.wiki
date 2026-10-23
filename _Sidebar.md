@@ -2,11 +2,12 @@
 
 - [Home](Home)
 - [Getting started](Getting-Started)
+- [Mobile guide](Mobile-Guide)
 - [Automated Traccar + Traccar Scope installation](Install-Traccar-and-Traccar-Scope)
 - [Traccar Scope API](Traccar-Scope-API)
 - [Map and vehicle status](Map-and-Vehicle-Status)
 - [Route point telemetry](Map-Point-Telemetry)
-- [History and trips](History-and-Trips)
+- [Trips, days, tags, and notes](History-and-Trips)
 - [Telemetry graphs](Telemetry-Graphs)
 - [Reports](Reports)
 - [Settings and vehicle setup](Settings-and-Vehicle-Setup)
